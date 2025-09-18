@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Rename Tab</title>
+  <style>
+    body {
+      width: 250px;
+      padding: 10px;
+      font-family: sans-serif;
+    }
+    input[type="text"] {
+      width: 95%;
+      margin-bottom: 10px;
+    }
+    button {
+      width: 48%;
+    }
+    #buttonDiv {
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div id="renameOptionDiv">
+    <label>
+      <input type="radio" name="renameOption" value="tab" checked>
+      Rename only this tab
+    </label><br>
+    <label>
+      <input type="radio" name="renameOption" value="url">
+      Rename all pages on this website
+    </label>
+  </div>
+  <hr>
+  <div>
+    <label for="name">New title:</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter new title..."><br>
+    <div id="buttonDiv">
+      <button id="save">Save</button>
+      <button id="reset">Reset</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
